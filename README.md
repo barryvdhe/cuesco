@@ -1,4 +1,4 @@
-# smarte
+# HGE
 
 ## Introduction
 
