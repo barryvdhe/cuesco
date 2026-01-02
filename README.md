@@ -1,4 +1,4 @@
-# pasias
+# spotato
 
 ## Introduction
 
