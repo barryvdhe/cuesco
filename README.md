@@ -1,4 +1,4 @@
-# spotato
+# cuesco
 
 ## Introduction
 
